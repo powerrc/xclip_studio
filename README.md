@@ -100,4 +100,4 @@ Highlight candidates and jersey reads are suggestions and will not always be rig
 
 ## Feedback
 
-Questions, bug reports, feature requests and test results (especially on NVIDIA GPUs) are welcome on Reddit: [https://www.reddit.com/r/XbotGo_Users/s/ZkekmFgpM4](https://www.reddit.com/r/XbotGo_Users/s/ZkekmFgpM4)
+Questions, bug reports, feature requests and test results (especially on NVIDIA GPUs) are welcome on Reddit: [https://www.reddit.com/r/XbotGo_Users/s/mVvWZ3cUpu](https://www.reddit.com/r/XbotGo_Users/s/mVvWZ3cUpu)
